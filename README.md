@@ -1,330 +1,129 @@
-<div align="center">
 
-# 🕷️ Bala Bhaskar
 
-### Software Engineer • Python • Backend • FastAPI
+\<h1 align="center">Hey there! 👋 I'm Bala Bhaskar\</h1>
 
-**Building APIs • Solving Problems • Learning Every Day**
+\<h3 align="center">Software Engineer | Python Developer | Backend & AI/ML Enthusiast\</h3>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:8B0000,100:DC143C&height=140&section=header&animation=fadeIn" width="100%" alt="Spider-Man inspired header"/>
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:2563EB&height=180&section=header&text=Bala%20Bhaskar&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Building%20Software.%20Exploring%20AI.%20Engineering%20Solutions.&descAlignY=55&descSize=14](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:312E81,100:2563EB\&height=180\&section=header\&text=Bala%20Bhaskar\&fontSize=42\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=35\&desc=Building%20Software.%20Exploring%20AI.%20Engineering%20Solutions.\&descAlignY=55\&descSize=14)" width="100%" alt="Developer banner"/> \</p>
 
-<p>
-  <a href="https://github.com/Balubachala7302">
-    <img src="https://komarev.com/ghpvc/?username=Balubachala7302&label=PROFILE%20VIEWS&color=DC143C&style=flat-square" alt="Profile views"/>
-  </a>
-</p>
-
-</div>
+\<p align="center">   \<a href="[https://github.com/Balubachala7302](https://github.com/Balubachala7302)">     \<img src="[https://komarev.com/ghpvc/?username=Balubachala7302&label=Profile%20Views&color=6366F1&style=flat-square](https://komarev.com/ghpvc/?username=Balubachala7302\&label=Profile%20Views\&color=6366F1\&style=flat-square)" alt="Profile views"/>   \</a> \</p>
 
 ---
 
-## 🕸️ About Me
+## 📌 About Me
 
-I'm a **Software Engineer** focused on backend development, APIs,
-databases and problem solving.
-
-- 🐍 Building backend applications with **Python & FastAPI**
-- 🧠 Strengthening **Data Structures & Algorithms**
-- ⚡ Interested in **Backend Engineering & REST APIs**
-- 🗄️ Working with **SQL, MySQL & Oracle**
-- 🚀 Building practical projects and improving every day
-- 📚 Continuously learning new technologies and engineering practices
+- 👨‍💻 Computer Science Engineering graduate (2024).
+- 💼 Previously worked at Accenture as a Packaged Application Development Associate.
+- 🐍 Focused on Python, Backend Development and REST API Engineering.
+- ⚡ Experienced with FastAPI, Django, SQL and database operations.
+- 🤖 Exploring Artificial Intelligence, Machine Learning and LLM applications.
+- 🧪 Interested in software architecture, testing and intelligent systems.
+- 🎯 Aspiring Software Engineer with a long-term interest in AI/ML engineering.
 
 ---
 
-## 🖥️ `$ whoami`
+## 💼 Professional Experience
 
-```python
-class BalaBhaskar:
-    role = "Software Engineer"
-    stack = ["Python", "FastAPI", "SQL"]
-    focus = "Backend Engineering"
-    mindset = "Build • Learn • Improve • Repeat"
-```
+**Accenture | Packaged Application Development Associate**
 
----
+`September 2024 – February 2025`
 
-# ⚡ Tech Stack
-
-## 💻 Languages
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="55" height="55" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="55" height="55" alt="Java"/>
-</p>
-
-**Python • Java**
-
-## ⚙️ Backend & Frameworks
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="55" height="55" alt="FastAPI"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="55" height="55" alt="Django"/>
-</p>
-
-**FastAPI • Django • REST APIs • Pydantic • SQLAlchemy**
-
-## 🗄️ Databases
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="55" height="55" alt="MySQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="55" height="55" alt="Oracle"/>
-</p>
-
-**MySQL • Oracle • SQL**
-
-## 🛠️ Development Tools
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="55" height="55" alt="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="55" height="55" alt="GitHub"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="55" height="55" alt="VS Code"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="55" height="55" alt="Jira"/>
-</p>
-
-**Git • GitHub • VS Code • Jira**
-
-## 🔐 Backend Concepts
-
-`REST APIs` • `JWT Authentication` • `OAuth2` • `CRUD Operations` • `Pydantic` • `SQLAlchemy` • `Database Design` • `API Architecture`
+- Supported Curry's plc retail application.
+- Worked on Jira tickets and application support activities.
+- Handled customer credit and EMI transaction-related support.
+- Executed SQL queries and performed database updates.
+- Participated in knowledge transfer and application support workflows.
 
 ---
 
-# 💼 Experience
+## 🚀 Featured Projects
 
-## Accenture
+### 🧠 BLACK BOX AI
 
-### Packaged Application Development Associate
+AI-assisted investigation and analysis system.
 
-**September 2024 – February 2025**
+- Developed an investigation pipeline and structured analysis workflows.
+- Focused on application architecture and reliability.
+- Implemented automated testing with 53 passing tests.
 
-**Client:** Curry's plc
+🔗 [GitHub Repository](https://github.com/Balubachala7302/black-box-ai)
 
-- Worked on enterprise application development activities
-- Worked with SQL and database-related operations
-- Used Jira for task and issue tracking
-- Contributed to the Curry's plc client project
-- Worked as part of an enterprise development team
+### 🏎️ F1 Telemetry Dashboard
 
----
+Formula 1 telemetry analysis platform.
 
-# 🚀 Featured Projects
+- Developed backend APIs using FastAPI.
+- Implemented basic CSV upload functionality.
+- Exploring telemetry data processing and visualization.
 
-## 🕷️ 01 — FastAPI Job Board API
+🔗 [GitHub Repository](https://github.com/Balubachala7302/F1-Telemetry-Dashboard)
 
-A backend job-board application currently being developed using FastAPI, authentication, database models and CRUD operations.
+### ⚡ FastAPI Journey
 
-### Architecture
+Backend development project.
 
-```text
-                    ┌─────────────────┐
-                    │   FastAPI API   │
-                    └────────┬────────┘
-                             │
-                    ┌────────▼────────┐
-                    │ Authentication  │
-                    │      JWT        │
-                    └────────┬────────┘
-                             │
-                    ┌────────▼────────┐
-                    │    Services     │
-                    └────────┬────────┘
-                             │
-                    ┌────────▼────────┐
-                    │   SQLAlchemy    │
-                    └────────┬────────┘
-                             │
-                    ┌────────▼────────┐
-                    │    Database     │
-                    └─────────────────┘
-```
+- Implemented authentication and JWT security.
+- Practiced OAuth2 and Pydantic.
+- Built database CRUD operations.
+- Explored dependency injection and API architecture.
 
-### Tech Stack
-
-`Python` • `FastAPI` • `SQLAlchemy` • `JWT` • `Pydantic` • `SQL`
-
-🔗 **[View Repository](https://github.com/Balubachala7302/Job-Board-API)**
+🔗 [GitHub Profile](https://github.com/Balubachala7302)
 
 ---
 
-## 🏎️ 02 — F1 Telemetry Dashboard
+## 📊 GitHub Stats & Trophies
 
-A data-focused project exploring Formula 1 telemetry, data processing and visualization.
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Balubachala7302&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api?username=Balubachala7302\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)" width="49%" alt="GitHub stats"/>   \<img src="[https://streak-stats.demolab.com/?user=Balubachala7302&theme=tokyonight&hide_border=true&background=0D1117](https://streak-stats.demolab.com/?user=Balubachala7302\&theme=tokyonight\&hide_border=true\&background=0D1117)" width="49%" alt="GitHub streak"/> \</p>
 
-### Project Flow
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Balubachala7302&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=Balubachala7302\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)" alt="Top languages"/> \</p>
 
-```text
-F1 Data
-   ↓
-Data Processing
-   ↓
-Data Analysis
-   ↓
-Visualization
-```
-
-### Tech Stack
-
-`Python` • `Data Analysis` • `Data Visualization`
-
-🔗 **[View Repository](https://github.com/Balubachala7302/F1-Telemetry-Dashboard)**
+\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=Balubachala7302&theme=algolia&no-frame=true&no-bg=true&margin-w=4](https://github-profile-trophy.vercel.app/?username=Balubachala7302\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=4)" width="100%" alt="GitHub trophies"/> \</p>
 
 ---
 
-## 🐍 03 — FastAPI Journey
+## 🛠️ Languages & Tools
 
-A structured hands-on FastAPI learning journey following an 80/20 approach.
+### Programming Languages
 
-### Topics Covered
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,java&theme=dark](https://skillicons.dev/icons?i=python,java\&theme=dark)" alt="Python and Java"/> \</p>
 
-```text
-Day 01 → FastAPI Basics
-Day 02 → Project Setup & Git
-Day 03 → Pydantic & Dependencies
-Day 04 → API Development
-Day 05 → JWT Authentication
-Day 06 → Authorization
-Day 07 → Refactoring
-Day 08 → Backend Structure
-Day 09 → SQLAlchemy & Database
-```
+### Backend Development
 
-### Tech Stack
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=fastapi,django&theme=dark](https://skillicons.dev/icons?i=fastapi,django\&theme=dark)" alt="FastAPI and Django"/> \</p>
 
-`Python` • `FastAPI` • `Pydantic` • `JWT` • `SQLAlchemy` • `OAuth2` • `Uvicorn`
+### Databases
 
-🔗 **[View Repository](https://github.com/Balubachala7302/fastapi-journey)**
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=mysql,postgres,sqlite&theme=dark](https://skillicons.dev/icons?i=mysql,postgres,sqlite\&theme=dark)" alt="Database technologies"/>   \<img src="[https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge\&logo=oracle\&logoColor=white)" alt="Oracle"/> \</p>
+
+### AI & Machine Learning
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=for-the-badge\&logo=openai\&logoColor=white)" alt="AI"/>   \<img src="[https://img.shields.io/badge/LLM_Applications-312E81?style=for-the-badge&logoColor=white](https://img.shields.io/badge/LLM_Applications-312E81?style=for-the-badge\&logoColor=white)" alt="LLM applications"/> \</p>
+
+### Tools & Development Environment
+
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman\&theme=dark)" alt="Developer tools"/>   \<img src="[https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge\&logo=jira\&logoColor=white)" alt="Jira"/> \</p>
 
 ---
 
-## 🧠 04 — Spam Detection Using Supervised Learning
+## 🏆 Certifications
 
-A machine-learning project focused on detecting spam using supervised learning techniques.
-
-### Tech Stack
-
-`Python` • `Machine Learning` • `Supervised Learning` • `Data Processing`
+- Oracle AI Vector Search Certified Professional (2025)
+- Oracle MySQL HeatWave Implementation (2025)
 
 ---
 
-# 🧩 DSA & Problem Solving
+## 📈 Contribution Activity
 
-Currently strengthening my **Data Structures & Algorithms** skills and building consistency through LeetCode practice.
-
-### Focus Areas
-
-`Arrays` • `Strings` • `Hashing` • `Linked Lists` • `Stacks` • `Queues` • `Sorting` • `Binary Search` • `Trees` • `Recursion` • `Dynamic Programming`
-
-<p>
-  <a href="https://leetcode.com/u/balurobert_72/">
-    <img src="https://img.shields.io/badge/LeetCode-baluRobert__72-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
-  </a>
-</p>
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Balubachala7302&bg_color=0D1117&color=818CF8&line=6366F1&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Balubachala7302\&bg_color=0D1117\&color=818CF8\&line=6366F1\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" alt="GitHub activity graph"/> \</p>
 
 ---
 
-# 🏆 Certifications
+## 🔗 Connect With Me
 
-### Oracle AI Vector Search Certified Professional
+\<p align="center">   \<a href="[https://github.com/Balubachala7302](https://github.com/Balubachala7302)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/bala-bhaskar-bachala-75a00721a/](https://www.linkedin.com/in/bala-bhaskar-bachala-75a00721a/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a> \</p>
 
-**Oracle • 2025**
+\<p align="center">   \<i>Building today. Engineering tomorrow.\</i> \</p>
 
-### Oracle MySQL HeatWave Implementation
-
-**Oracle • 2025**
-
----
-
-# 🧠 Currently Learning
-
-```text
-🐍 Python
-   └── Writing cleaner and more maintainable code
-
-⚡ FastAPI
-   └── Building production-style REST APIs
-
-🧠 Data Structures & Algorithms
-   └── Improving algorithmic thinking
-
-⚙️ System Design
-   └── Understanding scalable backend architecture
-```
-
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Balubachala7302&theme=2077" width="95%" />
-
-<br><br>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Balubachala7302&theme=2077" height="180" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Balubachala7302&theme=2077&utcOffset=5.5" height="180" />
-
-</div>
-
----
-
-# 🔥 Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Balubachala7302&theme=dark&hide_border=true&ring=DC143C&fire=DC143C&currStreakLabel=DC143C" alt="GitHub Contribution Streak"/>
-
-</div>
-
----
-
-# 🎯 2026 Goals
-
-```text
-☑ Build real-world backend projects
-☑ Strengthen Python fundamentals
-☑ Continue FastAPI development
-
-☐ Master Data Structures & Algorithms
-☐ Improve System Design
-☐ Build production-ready APIs
-☐ Contribute to Open Source
-☐ Become a stronger Software Engineer
-```
-
----
-
-# 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/Balubachala7302">
-  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<a href="https://www.linkedin.com/in/bala-bhaskar-bachala-75a00721/">
-  <img src="https://img.shields.io/badge/LinkedIn-8B0000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="https://leetcode.com/u/balurobert_72/">
-  <img src="https://img.shields.io/badge/LeetCode-111111?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-```text
-╔══════════════════════════════════════════╗
-║                                          ║
-║       BUILD • LEARN • IMPROVE            ║
-║                                          ║
-╚══════════════════════════════════════════╝
-```
-
-### 🕷️ With great code comes great responsibility.
-
-</div>
+\<p align="center">
+&#x20; \<sub>Thanks for visiting my profile! ⭐\</sub>
+\</p>
